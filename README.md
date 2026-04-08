@@ -16,4 +16,17 @@ ansible --version
 4. it is medetry to edit host file for connecting the server susing master 
 # path sudo vim/etc/host 
 for updating the host file we fistly collect all servers public ip address to edit file 
-nad into the host file we need to 
+and into the host file we need to add the server id address like this
+into the bottom of EX.2
+
+[Servers]
+Server_1 ansible_host=(public ip of the server1)
+Server_2 ansible_host=(public ip of the server2)
+Server_3 ansible_host=(public ip of the server3)
+
+if we need 2 server of devlopment evn and 1 server is production env so we can configure like this 
+[dev_server]
+Server_1 ansible_host=(public ip of the server1)
+Server_2 ansible_host=(public ip of the server2)
+[prd_server]
+Server_3 ansible_host=(public ip of the server3)
